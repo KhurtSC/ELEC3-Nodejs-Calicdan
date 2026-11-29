@@ -1,4 +1,4 @@
-# ELEC 3 – Node.js
+# ELEC 3 - Node.js
 
 **Name:** [YOUR FIRST NAME M.] Calicdan
 **Section:** IV-BSIT [A/B/C]

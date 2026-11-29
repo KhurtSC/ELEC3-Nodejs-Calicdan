@@ -1,0 +1,19 @@
+{
+  "name": "n1-setup",
+  "version": "1.0.0",
+  "description": "node project-elec",
+  "license": "ISC",
+  "author": "Khurt Calicdan",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

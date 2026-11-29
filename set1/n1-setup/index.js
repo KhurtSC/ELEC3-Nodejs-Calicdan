@@ -1,0 +1,1 @@
+console.log("Hello! My name is Khurt Calicdan, and this is my N1 Node project.");
